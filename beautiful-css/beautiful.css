@@ -9,7 +9,6 @@ body {
     font-family: 'Munetios UI v4 Font', system-ui, sans-serif;
      font-variation-settings:
           "slnt" 0,
-          "wdth" 100,
           "GRAD" 0,
           "ROND" 10;
 
@@ -17,7 +16,6 @@ body {
 h1, h2, h3, h4, h5, h6 {
        font-variation-settings:
           "slnt" 0,
-          "wdth" 102,
           "GRAD" 0,
           "ROND" 80;
 }
